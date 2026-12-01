@@ -74,6 +74,7 @@ Marketplaces for freelance, independent, and project-based work.
 - [Contra](https://contra.com/) — Commission-free freelance marketplace.
 - [Guru](https://www.guru.com/) — Freelance project platform.
 - [Braintrust](https://www.usebraintrust.com/) — Decentralized talent network.
+- [chainjobs](https://chainjobs.app/) — Web3 jobs and freelance gigs with 0% platform commission.
 
 ## Design & Creative Roles
 
