@@ -122,6 +122,7 @@ Directories and resources for discovering remote-first employers.
 
 Tools and resources that help improve remote job searches and applications.
 
+- [CareerBoom](https://careerboom.ai) — AI career agent that searches jobs, tailors ATS resumes and cover letters, and applies with your approval.
 - [Huntr](https://huntr.co/) — Job application tracking platform.
 - [Teal](https://www.tealhq.com/) — Career development and job search toolkit.
 - [Resume Worded](https://resumeworded.com/) — Resume and LinkedIn optimization platform.
