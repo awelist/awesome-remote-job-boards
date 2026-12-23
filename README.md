@@ -95,6 +95,7 @@ Remote opportunities focused on marketing, content, SEO, and communications.
 - [Content Writing Jobs](https://contentwritingjobs.com/) — Remote writing and editorial jobs.
 - [Dynamite Jobs](https://dynamitejobs.com/) — Remote jobs across marketing, operations, and growth.
 - [MarketerHire](https://marketerhire.com/) — Marketplace for freelance marketing professionals.
+- [MarketingJobs.io](https://marketingjobs.io/) — Dedicated marketing and growth job board with remote filters and quarterly hiring reports.
 - [GrowthHackers Jobs](https://growthhackers.com/) — Growth marketing and startup opportunities.
 
 ## Executive & Leadership Roles
