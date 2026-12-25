@@ -37,6 +37,7 @@ Platforms featuring remote opportunities across multiple industries and discipli
 - [Jobspresso](https://jobspresso.co/) — Curated remote jobs in technology, marketing, and support.
 - [Working Nomads](https://www.workingnomads.com/) — Remote jobs for professionals and digital nomads.
 - [Remote Jobs](https://remotejobs.com/) — Global remote job marketplace.
+- [totallyremote.work](https://totallyremote.work/) — 100% remote jobs with disclosed pay, 30-day expiry, and zero hybrid listings.
 
 ## Technology & Developer Job Boards
 
