@@ -34,7 +34,8 @@ Platforms featuring remote opportunities across multiple industries and discipli
 - [Remotive](https://remotive.com/) — Remote job board and remote work community.
 - [Remote.co](https://remote.co/) — Curated remote jobs and remote work resources.
 - [FlexJobs](https://www.flexjobs.com/) — Curated remote, flexible, and hybrid opportunities.
-- [Jobspresso](https://jobspresso.co/) — Curated remote jobs in technology, marketing, and support.
+- [JobFeedX](https://www.jobfeedx.xyz/) — Verified Arabic and global jobs from official sources, updated daily.-
+-  [Jobspresso](https://jobspresso.co/) — Curated remote jobs in technology, marketing, and support.
 - [Working Nomads](https://www.workingnomads.com/) — Remote jobs for professionals and digital nomads.
 - [Remote Jobs](https://remotejobs.com/) — Global remote job marketplace.
 
