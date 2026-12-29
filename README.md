@@ -1,8 +1,23 @@
-# Awesome Remote Job Boards [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome Remote Job Boards
 
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support)
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome)
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+## Table of Contents
+
+- [General Remote Job Boards](#general-remote-job-boards)
+- [Technology & Developer Job Boards](#technology-developer-job-boards)
+- [Startup & Growth Companies](#startup-growth-companies)
+- [Freelance & Contract Platforms](#freelance-contract-platforms)
+- [Design & Creative Roles](#design-creative-roles)
+- [Marketing & Content Roles](#marketing-content-roles)
+- [Executive & Leadership Roles](#executive-leadership-roles)
+- [Remote Company Directories](#remote-company-directories)
+- [Job Search Resources](#job-search-resources)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 > A curated list of remote job boards, distributed work platforms, global hiring marketplaces, and resources for finding remote employment opportunities.
 
@@ -11,19 +26,6 @@ Remote work has transformed how organizations hire and how professionals build c
 This list is intended for job seekers, digital nomads, freelancers, remote professionals, recruiters, hiring managers, and organizations building distributed teams.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
-
-## Contents
-
-- [General Remote Job Boards](#general-remote-job-boards)
-- [Technology & Developer Job Boards](#technology--developer-job-boards)
-- [Startup & Growth Companies](#startup--growth-companies)
-- [Freelance & Contract Platforms](#freelance--contract-platforms)
-- [Design & Creative Roles](#design--creative-roles)
-- [Marketing & Content Roles](#marketing--content-roles)
-- [Executive & Leadership Roles](#executive--leadership-roles)
-- [Remote Company Directories](#remote-company-directories)
-- [Job Search Resources](#job-search-resources)
-- [Related Awesome Lists](#related-awesome-lists)
 
 ## General Remote Job Boards
 
@@ -150,4 +152,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
