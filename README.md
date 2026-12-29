@@ -4,6 +4,14 @@
 
 [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
+> A curated list of remote job boards, distributed work platforms, global hiring marketplaces, and resources for finding remote employment opportunities.
+
+Remote work has transformed how organizations hire and how professionals build careers. From fully distributed companies to hybrid teams and freelance marketplaces, remote job boards help connect employers with talent across geographic boundaries and time zones.
+
+This list is intended for job seekers, digital nomads, freelancers, remote professionals, recruiters, hiring managers, and organizations building distributed teams.
+
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+
 ## Table of Contents
 
 - [General Remote Job Boards](#general-remote-job-boards)
@@ -18,14 +26,6 @@
 - [Related Awesome Lists](#related-awesome-lists)
 - [Contribute](#contribute)
 - [License](#license)
-
-> A curated list of remote job boards, distributed work platforms, global hiring marketplaces, and resources for finding remote employment opportunities.
-
-Remote work has transformed how organizations hire and how professionals build careers. From fully distributed companies to hybrid teams and freelance marketplaces, remote job boards help connect employers with talent across geographic boundaries and time zones.
-
-This list is intended for job seekers, digital nomads, freelancers, remote professionals, recruiters, hiring managers, and organizations building distributed teams.
-
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
 ## General Remote Job Boards
 

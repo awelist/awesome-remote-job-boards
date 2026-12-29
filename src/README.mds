@@ -2,8 +2,6 @@ doc "Awesome Remote Job Boards" {
   badges []
   | [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
-  toc = auto
-
   | > A curated list of remote job boards, distributed work platforms, global hiring marketplaces, and resources for finding remote employment opportunities.
   |
   | Remote work has transformed how organizations hire and how professionals build careers. From fully distributed companies to hybrid teams and freelance marketplaces, remote job boards help connect employers with talent across geographic boundaries and time zones.
@@ -12,6 +10,7 @@ doc "Awesome Remote Job Boards" {
   |
   | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
+toc = auto
   section "General Remote Job Boards" {
     | Platforms featuring remote opportunities across multiple industries and disciplines.
     |
