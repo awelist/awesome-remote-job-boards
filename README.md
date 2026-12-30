@@ -42,6 +42,7 @@ Platforms featuring remote opportunities across multiple industries and discipli
 
 ## Technology & Developer Job Boards
 
+- [AITraining.jobs](https://aitraining.jobs) - Remote AI training, RLHF, coding-agent evaluation, and domain-expert jobs across 20+ platforms with advertised pay and an open JSON API.
 Job boards focused on software engineering, DevOps, AI, data, and technical careers.
 
 - [Arc](https://arc.dev/) — Remote developer jobs and talent marketplace.
