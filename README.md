@@ -2,7 +2,7 @@
 
 
 
-[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
 > A curated list of remote job boards, distributed work platforms, global hiring marketplaces, and resources for finding remote employment opportunities.
 
@@ -10,7 +10,7 @@ Remote work has transformed how organizations hire and how professionals build c
 
 This list is intended for job seekers, digital nomads, freelancers, remote professionals, recruiters, hiring managers, and organizations building distributed teams.
 
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 ## Table of Contents
 
@@ -133,16 +133,16 @@ Tools and resources that help improve remote job searches and applications.
 
 ## Related Awesome Lists
 
-- [Awesome Digital Nomads](https://github.com/brandonhimpfen/awesome-digital-nomads) — Resources, tools, and platforms for digital nomads.
-- [Awesome Remote Work](https://github.com/brandonhimpfen/awesome-remote-work) — Tools, platforms, and resources for distributed work.
-- [Awesome Freelancing](https://github.com/brandonhimpfen/awesome-freelancing) — Resources and tools for freelance professionals.
-- [Awesome Productivity](https://github.com/brandonhimpfen/awesome-productivity) — Tools and systems for improving productivity.
-- [Awesome LinkedIn](https://github.com/brandonhimpfen/awesome-linkedin) — Resources, tools, and guides for LinkedIn users.
-- [Awesome SaaS](https://github.com/brandonhimpfen/awesome-saas) — Resources and tools for SaaS businesses and professionals.
-- [Awesome Digital Marketing](https://github.com/brandonhimpfen/awesome-digital-marketing) — Resources and platforms for digital marketers.
-- [Awesome Startup Resources](https://github.com/brandonhimpfen/awesome-startup-resources) — Resources for startup founders and teams.
-- [Awesome Online Learning](https://github.com/brandonhimpfen/awesome-online-learning) — Platforms and resources for continuous learning.
-- [Awesome Self-Learning](https://github.com/brandonhimpfen/awesome-self-learning) — Resources and methodologies for independent learning.
+- [Awesome Digital Nomads](https://github.com/awelist/awesome-digital-nomads) — Resources, tools, and platforms for digital nomads.
+- [Awesome Remote Work](https://github.com/awelist/awesome-remote-work) — Tools, platforms, and resources for distributed work.
+- [Awesome Freelancing](https://github.com/awelist/awesome-freelancing) — Resources and tools for freelance professionals.
+- [Awesome Productivity](https://github.com/awelist/awesome-productivity) — Tools and systems for improving productivity.
+- [Awesome LinkedIn](https://github.com/awelist/awesome-linkedin) — Resources, tools, and guides for LinkedIn users.
+- [Awesome SaaS](https://github.com/awelist/awesome-saas) — Resources and tools for SaaS businesses and professionals.
+- [Awesome Digital Marketing](https://github.com/awelist/awesome-digital-marketing) — Resources and platforms for digital marketers.
+- [Awesome Startup Resources](https://github.com/awelist/awesome-startup-resources) — Resources for startup founders and teams.
+- [Awesome Online Learning](https://github.com/awelist/awesome-online-learning) — Platforms and resources for continuous learning.
+- [Awesome Self-Learning](https://github.com/awelist/awesome-self-learning) — Resources and methodologies for independent learning.
 
 ## Contribute
 
